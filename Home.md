@@ -39,8 +39,10 @@ tambah-alamat.component.html
 ![image](https://user-images.githubusercontent.com/62324818/79248114-9acc3800-7ea5-11ea-95c1-7bed6795c25f.png)
 tambah-alamat.component.ts
 ![image](https://user-images.githubusercontent.com/62324818/79248175-ad467180-7ea5-11ea-97c8-52be264e3bd9.png)
+app.component.css
 ![image](https://user-images.githubusercontent.com/62324818/79248224-bb948d80-7ea5-11ea-8434-b1e0d5f1a383.png)
-rrrrrr
+
+dialog-konfirmasi.component.html
 ![image](https://user-images.githubusercontent.com/62324818/79248260-cbac6d00-7ea5-11ea-8fa2-ada68c143c3e.png)
 ![image](https://user-images.githubusercontent.com/62324818/79249505-8c7f1b80-7ea7-11ea-9c8d-d4a3ef8efd81.png)
 ![image](https://user-images.githubusercontent.com/62324818/79251295-26e05e80-7eaa-11ea-8509-aab282282eef.png)
