@@ -44,9 +44,15 @@ app.component.css
 
 dialog-konfirmasi.component.html
 ![image](https://user-images.githubusercontent.com/62324818/79248260-cbac6d00-7ea5-11ea-8fa2-ada68c143c3e.png)
+detail-alamat.component.html
 ![image](https://user-images.githubusercontent.com/62324818/79249505-8c7f1b80-7ea7-11ea-9c8d-d4a3ef8efd81.png)
+
+8. localhost/phpmyadmin
 ![image](https://user-images.githubusercontent.com/62324818/79251295-26e05e80-7eaa-11ea-8509-aab282282eef.png)
+detail-alamat.component.ts
 ![image](https://user-images.githubusercontent.com/62324818/79249684-d7992e80-7ea7-11ea-9fff-1db909b83093.png)
+
+9. berikut Tampilan Pada localhost/buku-alamat
 ![image](https://user-images.githubusercontent.com/62324818/79249791-fac3de00-7ea7-11ea-81b9-b2a89a56e5a2.png)
 ![image](https://user-images.githubusercontent.com/62324818/79250126-71f97200-7ea8-11ea-8211-9cb3ce7f9df5.png)
 
