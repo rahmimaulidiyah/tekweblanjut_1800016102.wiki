@@ -11,17 +11,15 @@ coding intinya dan ini hasilnya pada setiap coding
 ![image](https://user-images.githubusercontent.com/62324818/79246904-fe556600-7ea3-11ea-89c4-553a87734637.png)
 
 ![image](https://user-images.githubusercontent.com/62324818/79246930-090ffb00-7ea4-11ea-8bae-fed4dedb1dc0.png)
-5. ng generate component tambah-alamat 
+
 ![image](https://user-images.githubusercontent.com/62324818/79246995-1d53f800-7ea4-11ea-95f7-593d3503e84c.png)
-6
-![image](https://user-images.githubusercontent.com/62324818/79247085-3b215d00-7ea4-11ea-9085-efc05853e50d.png)
-
+4. ng generate component tambah-alamat 
 ![image](https://user-images.githubusercontent.com/62324818/79247095-41afd480-7ea4-11ea-8400-28ce38746b1f.png)
-
+5. ng generate component detail-alamat
 ![image](https://user-images.githubusercontent.com/62324818/79247171-5d1adf80-7ea4-11ea-9284-bc1378b29d7c.png)
 
 
-4. berikute hasil dari codingannya
+. berikute hasil dari codingannya
 
 ![image](https://user-images.githubusercontent.com/62324818/79247496-d286b000-7ea4-11ea-81f5-46a184fdb5e3.png)
 ![image](https://user-images.githubusercontent.com/62324818/79247666-006bf480-7ea5-11ea-9ef6-00898ea77bfb.png)
