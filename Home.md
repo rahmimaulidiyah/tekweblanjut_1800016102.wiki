@@ -35,7 +35,9 @@ database.php
 
 ![image](https://user-images.githubusercontent.com/62324818/79247823-2f826600-7ea5-11ea-857b-60304c9cede2.png)
 
+tambah-alamat.component.html
 ![image](https://user-images.githubusercontent.com/62324818/79248114-9acc3800-7ea5-11ea-95c1-7bed6795c25f.png)
+tambah-alamat.component.ts
 ![image](https://user-images.githubusercontent.com/62324818/79248175-ad467180-7ea5-11ea-97c8-52be264e3bd9.png)
 ![image](https://user-images.githubusercontent.com/62324818/79248224-bb948d80-7ea5-11ea-8434-b1e0d5f1a383.png)
 rrrrrr
