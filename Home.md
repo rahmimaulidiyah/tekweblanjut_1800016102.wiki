@@ -1,3 +1,9 @@
+langkah praktikum :
+
+1. Membuat folder buku-alamat via cmd/terminal ng new buku-alamat tunggu hingga selesai dan ng serve memanggil localhost:4200
+2. Selanjutnya buka localhost:4200 dan membuat codingan menggunakan sublime
+3. kemudian buka cmd /terminal ketik ng add @angular/material membuat choose theme dan bisa memilih warna
+coding intinya dan ini hasilnya pada setiap coding
 ![image](https://user-images.githubusercontent.com/62324818/79246865-f1d10d80-7ea3-11ea-84a1-6440daead08f.png)
 
 ![image](https://user-images.githubusercontent.com/62324818/79246904-fe556600-7ea3-11ea-89c4-553a87734637.png)
@@ -19,14 +25,12 @@
 
 ![image](https://user-images.githubusercontent.com/62324818/79247823-2f826600-7ea5-11ea-857b-60304c9cede2.png)
 
-
-
 ![image](https://user-images.githubusercontent.com/62324818/79248114-9acc3800-7ea5-11ea-95c1-7bed6795c25f.png)
 ![image](https://user-images.githubusercontent.com/62324818/79248175-ad467180-7ea5-11ea-97c8-52be264e3bd9.png)
 ![image](https://user-images.githubusercontent.com/62324818/79248224-bb948d80-7ea5-11ea-8434-b1e0d5f1a383.png)
 ![image](https://user-images.githubusercontent.com/62324818/79248260-cbac6d00-7ea5-11ea-8fa2-ada68c143c3e.png)
 ![image](https://user-images.githubusercontent.com/62324818/79249505-8c7f1b80-7ea7-11ea-9c8d-d4a3ef8efd81.png)
-
+![image](https://user-images.githubusercontent.com/62324818/79251295-26e05e80-7eaa-11ea-8509-aab282282eef.png)
 ![image](https://user-images.githubusercontent.com/62324818/79249684-d7992e80-7ea7-11ea-9fff-1db909b83093.png)
 ![image](https://user-images.githubusercontent.com/62324818/79249791-fac3de00-7ea7-11ea-81b9-b2a89a56e5a2.png)
 ![image](https://user-images.githubusercontent.com/62324818/79250126-71f97200-7ea8-11ea-8211-9cb3ce7f9df5.png)
