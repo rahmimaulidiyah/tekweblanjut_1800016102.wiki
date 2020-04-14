@@ -25,11 +25,13 @@ coding intinya dan ini hasilnya pada setiap coding
 7. berikute hasil dari codingan menggunakan sublime
 
 app.module.ts
+
 ![image](https://user-images.githubusercontent.com/62324818/79247496-d286b000-7ea4-11ea-81f5-46a184fdb5e3.png)
 app.component.ts
+
 ![image](https://user-images.githubusercontent.com/62324818/79247666-006bf480-7ea5-11ea-9ef6-00898ea77bfb.png)
+
 database.php
-![image](https://user-images.githubusercontent.com/62324818/79247700-0c57b680-7ea5-11ea-94f9-7c0347cfbcc4.png)
 
 ![image](https://user-images.githubusercontent.com/62324818/79247823-2f826600-7ea5-11ea-857b-60304c9cede2.png)
 
